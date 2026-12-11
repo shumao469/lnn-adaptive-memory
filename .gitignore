@@ -3,3 +3,22 @@ __pycache__/
 .venv/
 outputs/
 .pytest_cache/
+
+# Generated scene-grouped predictor runs
+experiments/memory_write/predictor_confirmation/run/
+experiments/memory_write/predictor_confirmation/smoke/
+experiments/memory_write/predictor_confirmation/expanded_development/
+experiments/memory_write/predictor_confirmation/expanded_smoke/
+experiments/memory_write/predictor_confirmation/new_conditional_confirmation/
+experiments/memory_write/predictor_confirmation/progress.json
+experiments/memory_write/predictor_confirmation/development_diagnostic.json
+
+# Generated cart-pole checkpoints, rollouts and run metadata
+experiments/cartpole_kalman/*.pt
+experiments/cartpole_kalman/*_rows.jsonl
+experiments/cartpole_kalman/*_progress.json
+experiments/cartpole_kalman/*_summary.json
+experiments/cartpole_kalman/*_protocol.json
+experiments/cartpole_kalman/*_analysis.json
+experiments/cartpole_kalman/next_robot_progress.json
+experiments/cartpole_kalman/torch_cache/

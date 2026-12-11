@@ -108,6 +108,15 @@ observer dependencies.
 
 ![Illustrative two-joint robotic arm](experiments/memory_write/assets/robot_arm.svg)
 
+## Additional training workflows
+
+Two new simulation workflows are included:
+
+- [Scene-grouped memory-write predictor](experiments/memory_write/predictor_confirmation/README.md): fits a causal predictor from paired retain–skip outcomes, checks it on expanded development scenes, and conditionally evaluates a fresh scene bank.
+- [Cart-pole observer comparison](experiments/cartpole_kalman/README.md): trains fixed- and adaptive-gain neural residual observers and compares them with adaptive-innovation and Huber-robust Kalman filters in paired simulated closed-loop scenarios.
+
+Each package documents dependencies, run order, generated files and scope. Its generated checkpoints and run artifacts are excluded by `.gitignore`.
+
 ## License and citation
 
 The project authors have not yet specified a license or citation metadata for
