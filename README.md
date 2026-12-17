@@ -117,6 +117,10 @@ Two new simulation workflows are included:
 
 Each package documents dependencies, run order, generated files and scope. Its generated checkpoints and run artifacts are excluded by `.gitignore`.
 
+## Temporal memory validation
+
+The [temporal memory validation package](experiments/temporal_memory_validation/README.md) organizes the paired simulation workflows for memory-write utility, causal gating, effective memory, time-constant interventions and cart-pole control. It includes source interfaces, dependency setup and run instructions.
+
 ## License and citation
 
 The project authors have not yet specified a license or citation metadata for
