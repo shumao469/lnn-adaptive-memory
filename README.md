@@ -123,9 +123,7 @@ The [temporal memory validation package](experiments/temporal_memory_validation/
 
 ## License and citation
 
-The project authors have not yet specified a license or citation metadata for
-this release. Contact the repository owner before reuse beyond applicable
-default copyright permissions.
+For licensing and citation information, contact the repository owner before reuse beyond applicable default copyright permissions.
 
 ## Mechanism studies and reproduction
 

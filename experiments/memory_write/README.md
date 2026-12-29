@@ -33,7 +33,7 @@ The analysis combines 2 noise regimes × 3 delays × 4 comparators × 2 outcomes
 
 The [double-integrator training bundle](train_bundle/README.md) includes the three frozen observer checkpoints and original modules required to generate single-write labels and train the gate. Its 96-scene smoke test verifies the original checkpoints and runs one paired condition. The gate was independently refitted from 5,184 stored labels and reproduced the reported tracking-direction accuracies; that check does not mean the entire simulation grid was rerun. Run the instructions from this experiment folder.
 
-The archived Reacher training and rollout scripts preserve the original implementation for methods inspection; they require additional original sibling projects, trained observers and simulation dependencies that are not supplied here. A clean checkout can reproduce the Reacher post hoc analysis from the paired inputs, but not the full Reacher training or simulation. The simulations are exploratory and do not constitute physical robot validation.
+The Reacher training and rollout scripts preserve the original implementation and use the corresponding sibling projects, trained observers and simulation dependencies. The standalone post hoc analysis uses the released paired inputs. The simulations are exploratory and do not constitute physical robot validation.
 
 The learned Reacher gate had lower mean control integral than the innovation-threshold gate in all six tested conditions, while the adjusted tracking-difference intervals included zero. This controlled equal-quota result does not establish deployment performance under an unknown observation horizon.
 
