@@ -126,3 +126,10 @@ The [temporal memory validation package](experiments/temporal_memory_validation/
 The project authors have not yet specified a license or citation metadata for
 this release. Contact the repository owner before reuse beyond applicable
 default copyright permissions.
+
+## Mechanism studies and reproduction
+
+The [mechanism studies](experiments/mechanism_studies/README.md) include
+training, paired feedback, effective-memory kernels, timestamp audits and
+pinned public-flight replay. The guide gives dependencies, preflight checks,
+run order and input requirements. Generated study artifacts are stored locally.

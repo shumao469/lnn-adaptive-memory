@@ -1,0 +1,6 @@
+numpy>=1.26,<3
+scipy>=1.11,<2
+torch>=2.2,<3
+mujoco>=3.1,<4
+gymnasium>=0.29,<2
+ncps>=1.0,<2

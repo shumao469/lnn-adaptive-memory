@@ -22,3 +22,7 @@ experiments/cartpole_kalman/*_protocol.json
 experiments/cartpole_kalman/*_analysis.json
 experiments/cartpole_kalman/next_robot_progress.json
 experiments/cartpole_kalman/torch_cache/
+experiments/mechanism_studies/**/source/
+experiments/mechanism_studies/**/outputs/
+experiments/mechanism_studies/**/results/
+experiments/mechanism_studies/**/runs/

@@ -1,0 +1,292 @@
+{
+  "kind": "public_external_real_motion_synthetic_sensor_replay_subset",
+  "repository": "syediu/nanobench",
+  "commit": "934a1ab92c458cad99c9278a5cb63bf68af6e56c",
+  "downloaded_at_utc": "2026-11-23T07:39:23.684786+00:00",
+  "whole_flight_split": [
+    {
+      "flight_id": "B2_circle_slow_rep2",
+      "split": "train",
+      "family": "B2_circle",
+      "speed": "slow",
+      "csv": "datasets/dataset/B2_circle_slow_rep2.csv",
+      "metadata": "datasets/dataset/B2_circle_slow_rep2_metadata.yaml"
+    },
+    {
+      "flight_id": "B2_circle_slow_rep3",
+      "split": "evaluation",
+      "family": "B2_circle",
+      "speed": "slow",
+      "csv": "datasets/dataset/B2_circle_slow_rep3.csv",
+      "metadata": "datasets/dataset/B2_circle_slow_rep3_metadata.yaml"
+    },
+    {
+      "flight_id": "B2_circle_medium_rep2",
+      "split": "train",
+      "family": "B2_circle",
+      "speed": "medium",
+      "csv": "datasets/dataset/B2_circle_medium_rep2.csv",
+      "metadata": "datasets/dataset/B2_circle_medium_rep2_metadata.yaml"
+    },
+    {
+      "flight_id": "B2_circle_medium_rep3",
+      "split": "evaluation",
+      "family": "B2_circle",
+      "speed": "medium",
+      "csv": "datasets/dataset/B2_circle_medium_rep3.csv",
+      "metadata": "datasets/dataset/B2_circle_medium_rep3_metadata.yaml"
+    },
+    {
+      "flight_id": "B2_circle_fast_rep2",
+      "split": "train",
+      "family": "B2_circle",
+      "speed": "fast",
+      "csv": "datasets/dataset/B2_circle_fast_rep2.csv",
+      "metadata": "datasets/dataset/B2_circle_fast_rep2_metadata.yaml"
+    },
+    {
+      "flight_id": "B2_circle_fast_rep3",
+      "split": "evaluation",
+      "family": "B2_circle",
+      "speed": "fast",
+      "csv": "datasets/dataset/B2_circle_fast_rep3.csv",
+      "metadata": "datasets/dataset/B2_circle_fast_rep3_metadata.yaml"
+    },
+    {
+      "flight_id": "B8_star_slow_rep1",
+      "split": "train",
+      "family": "B8_star",
+      "speed": "slow",
+      "csv": "datasets/dataset/B8_star_slow_rep1.csv",
+      "metadata": "datasets/dataset/B8_star_slow_rep1_metadata.yaml"
+    },
+    {
+      "flight_id": "B8_star_slow_rep3",
+      "split": "evaluation",
+      "family": "B8_star",
+      "speed": "slow",
+      "csv": "datasets/dataset/B8_star_slow_rep3.csv",
+      "metadata": "datasets/dataset/B8_star_slow_rep3_metadata.yaml"
+    },
+    {
+      "flight_id": "B8_star_medium_rep1",
+      "split": "train",
+      "family": "B8_star",
+      "speed": "medium",
+      "csv": "datasets/dataset/B8_star_medium_rep1.csv",
+      "metadata": "datasets/dataset/B8_star_medium_rep1_metadata.yaml"
+    },
+    {
+      "flight_id": "B8_star_medium_rep3",
+      "split": "evaluation",
+      "family": "B8_star",
+      "speed": "medium",
+      "csv": "datasets/dataset/B8_star_medium_rep3.csv",
+      "metadata": "datasets/dataset/B8_star_medium_rep3_metadata.yaml"
+    },
+    {
+      "flight_id": "B8_star_fast_rep1",
+      "split": "train",
+      "family": "B8_star",
+      "speed": "fast",
+      "csv": "datasets/dataset/B8_star_fast_rep1.csv",
+      "metadata": "datasets/dataset/B8_star_fast_rep1_metadata.yaml"
+    },
+    {
+      "flight_id": "B8_star_fast_rep3",
+      "split": "evaluation",
+      "family": "B8_star",
+      "speed": "fast",
+      "csv": "datasets/dataset/B8_star_fast_rep3.csv",
+      "metadata": "datasets/dataset/B8_star_fast_rep3_metadata.yaml"
+    }
+  ],
+  "files": [
+    {
+      "path": "README.md",
+      "bytes": 18341,
+      "git_blob_sha1": "470a058b8be4ac3ea7a6c70707ad0476ec0315ce",
+      "sha256": "dcdadfbc306d9218905e08e5710e1bd23f22522aa3d5d3d318821214404f8197",
+      "url": "https://raw.githubusercontent.com/syediu/nanobench/934a1ab92c458cad99c9278a5cb63bf68af6e56c/README.md"
+    },
+    {
+      "path": "LICENSE",
+      "bytes": 1517,
+      "git_blob_sha1": "52d887746a44c05fb29dbd985d49c436fd910f7d",
+      "sha256": "69901188c51f2f874baf81666074a9e8dfbeb581592a068ad60a10dd43a5de59",
+      "url": "https://raw.githubusercontent.com/syediu/nanobench/934a1ab92c458cad99c9278a5cb63bf68af6e56c/LICENSE"
+    },
+    {
+      "path": "datasets/dataset/B2_circle_slow_rep2.csv",
+      "bytes": 2827544,
+      "git_blob_sha1": "aa518943e36b192a01df651e99843479d9655ac9",
+      "sha256": "926a2881ad3590692047d193e1f9f0090b9dc258de7475f0e3038586fcbf9d89",
+      "url": "https://raw.githubusercontent.com/syediu/nanobench/934a1ab92c458cad99c9278a5cb63bf68af6e56c/datasets/dataset/B2_circle_slow_rep2.csv"
+    },
+    {
+      "path": "datasets/dataset/B2_circle_slow_rep2_metadata.yaml",
+      "bytes": 545,
+      "git_blob_sha1": "cab667e43106c480161ea263ae967e1fd09484e7",
+      "sha256": "e2348b535568a751e31117dea387feb73be136e08bd003575ce7fec014ac6f0f",
+      "url": "https://raw.githubusercontent.com/syediu/nanobench/934a1ab92c458cad99c9278a5cb63bf68af6e56c/datasets/dataset/B2_circle_slow_rep2_metadata.yaml"
+    },
+    {
+      "path": "datasets/dataset/B2_circle_slow_rep3.csv",
+      "bytes": 2828126,
+      "git_blob_sha1": "b95b6084cd24da6534541907adafd41cf763d538",
+      "sha256": "6a01162904e4941fa56505d2995205224aa61e8702782c6e6f670ac83eaaf50f",
+      "url": "https://raw.githubusercontent.com/syediu/nanobench/934a1ab92c458cad99c9278a5cb63bf68af6e56c/datasets/dataset/B2_circle_slow_rep3.csv"
+    },
+    {
+      "path": "datasets/dataset/B2_circle_slow_rep3_metadata.yaml",
+      "bytes": 545,
+      "git_blob_sha1": "6f74550df565a4dd0e3874733a2b098d5d3c49d5",
+      "sha256": "93b4886e89d445bdb3264e19bcf2f88ceaeebea77d343239c126aa1ba90f50c3",
+      "url": "https://raw.githubusercontent.com/syediu/nanobench/934a1ab92c458cad99c9278a5cb63bf68af6e56c/datasets/dataset/B2_circle_slow_rep3_metadata.yaml"
+    },
+    {
+      "path": "datasets/dataset/B2_circle_medium_rep2.csv",
+      "bytes": 2830853,
+      "git_blob_sha1": "e78e2325f8c8d9e0e947e7597848addf128e881c",
+      "sha256": "fc5579b60c791bf9045779c09d480fb81baef99d618a9197475e03afa1a52098",
+      "url": "https://raw.githubusercontent.com/syediu/nanobench/934a1ab92c458cad99c9278a5cb63bf68af6e56c/datasets/dataset/B2_circle_medium_rep2.csv"
+    },
+    {
+      "path": "datasets/dataset/B2_circle_medium_rep2_metadata.yaml",
+      "bytes": 547,
+      "git_blob_sha1": "03403fbc26de91b23c14f142af8348a7697848b1",
+      "sha256": "ef560fd445196a593901f95e9bd1c973e04dbb69bdc092a46c23ce095d579d00",
+      "url": "https://raw.githubusercontent.com/syediu/nanobench/934a1ab92c458cad99c9278a5cb63bf68af6e56c/datasets/dataset/B2_circle_medium_rep2_metadata.yaml"
+    },
+    {
+      "path": "datasets/dataset/B2_circle_medium_rep3.csv",
+      "bytes": 2841940,
+      "git_blob_sha1": "e4c9a3d73094520ef6eafe93aaa7e611b61ddb63",
+      "sha256": "5bb877fc5b2925a58d71a3ee5347471984d4d3227b523cfa673240c4bec422a8",
+      "url": "https://raw.githubusercontent.com/syediu/nanobench/934a1ab92c458cad99c9278a5cb63bf68af6e56c/datasets/dataset/B2_circle_medium_rep3.csv"
+    },
+    {
+      "path": "datasets/dataset/B2_circle_medium_rep3_metadata.yaml",
+      "bytes": 547,
+      "git_blob_sha1": "f285e998a5d331807dcf9b6adda2233594ad6a24",
+      "sha256": "c402e6506aa421bdd87d1e13c62abb53f97e8a57eb0dcb9e82e2aea49843268b",
+      "url": "https://raw.githubusercontent.com/syediu/nanobench/934a1ab92c458cad99c9278a5cb63bf68af6e56c/datasets/dataset/B2_circle_medium_rep3_metadata.yaml"
+    },
+    {
+      "path": "datasets/dataset/B2_circle_fast_rep2.csv",
+      "bytes": 2823768,
+      "git_blob_sha1": "85a6749006400b43a0049c9d0b0b5b6c6c70adac",
+      "sha256": "0f3c20f91b466a4050f223120d46d332c65c88ff3870b430d832385abb7c08ae",
+      "url": "https://raw.githubusercontent.com/syediu/nanobench/934a1ab92c458cad99c9278a5cb63bf68af6e56c/datasets/dataset/B2_circle_fast_rep2.csv"
+    },
+    {
+      "path": "datasets/dataset/B2_circle_fast_rep2_metadata.yaml",
+      "bytes": 545,
+      "git_blob_sha1": "295af492f48deb40658b3b79423efe38410d3515",
+      "sha256": "b161d115254ee9e464ce0020ff16477ae19a5bbb2042e68f73149a730060f65a",
+      "url": "https://raw.githubusercontent.com/syediu/nanobench/934a1ab92c458cad99c9278a5cb63bf68af6e56c/datasets/dataset/B2_circle_fast_rep2_metadata.yaml"
+    },
+    {
+      "path": "datasets/dataset/B2_circle_fast_rep3.csv",
+      "bytes": 2827695,
+      "git_blob_sha1": "26a375e5ed98485f8befc86090017c0e4135823c",
+      "sha256": "ed504a1251de09183d50996aff5743c503e197d682baad7e1f3327197291b985",
+      "url": "https://raw.githubusercontent.com/syediu/nanobench/934a1ab92c458cad99c9278a5cb63bf68af6e56c/datasets/dataset/B2_circle_fast_rep3.csv"
+    },
+    {
+      "path": "datasets/dataset/B2_circle_fast_rep3_metadata.yaml",
+      "bytes": 545,
+      "git_blob_sha1": "840d631b236ab1e31e16168d8dea1ad47f00a12c",
+      "sha256": "dab13d7834835406715910662e043bde7c9ce4cb98efb28b40487a495fe6dffc",
+      "url": "https://raw.githubusercontent.com/syediu/nanobench/934a1ab92c458cad99c9278a5cb63bf68af6e56c/datasets/dataset/B2_circle_fast_rep3_metadata.yaml"
+    },
+    {
+      "path": "datasets/dataset/B8_star_slow_rep1.csv",
+      "bytes": 2819994,
+      "git_blob_sha1": "76fa6469e30624e9329bb8ba0299c9a5883377dd",
+      "sha256": "02b3d1c235927ad6b057b22710faf0f62502afca7305f130cbace3f6506ec3ca",
+      "url": "https://raw.githubusercontent.com/syediu/nanobench/934a1ab92c458cad99c9278a5cb63bf68af6e56c/datasets/dataset/B8_star_slow_rep1.csv"
+    },
+    {
+      "path": "datasets/dataset/B8_star_slow_rep1_metadata.yaml",
+      "bytes": 539,
+      "git_blob_sha1": "c78c135022547c0f61406d9564e78cb8709c6785",
+      "sha256": "882050cc3413fa225cd037e4ce621d3880bfc6e368d15492a37b4a374ce9a3ff",
+      "url": "https://raw.githubusercontent.com/syediu/nanobench/934a1ab92c458cad99c9278a5cb63bf68af6e56c/datasets/dataset/B8_star_slow_rep1_metadata.yaml"
+    },
+    {
+      "path": "datasets/dataset/B8_star_slow_rep3.csv",
+      "bytes": 2802746,
+      "git_blob_sha1": "80478bad333548fb26ea2632fdf71009402e6413",
+      "sha256": "526599bd996649a0e916c6c2695c226b9c5deb1d647137ec90cc0d67d781c0e0",
+      "url": "https://raw.githubusercontent.com/syediu/nanobench/934a1ab92c458cad99c9278a5cb63bf68af6e56c/datasets/dataset/B8_star_slow_rep3.csv"
+    },
+    {
+      "path": "datasets/dataset/B8_star_slow_rep3_metadata.yaml",
+      "bytes": 543,
+      "git_blob_sha1": "88c81bfdaa083f27d2f5657f0e2c96475ac0f801",
+      "sha256": "a7554c326d406a39f597139ed84cbc6c6b02525e047050c451ad11c1943bf537",
+      "url": "https://raw.githubusercontent.com/syediu/nanobench/934a1ab92c458cad99c9278a5cb63bf68af6e56c/datasets/dataset/B8_star_slow_rep3_metadata.yaml"
+    },
+    {
+      "path": "datasets/dataset/B8_star_medium_rep1.csv",
+      "bytes": 2825996,
+      "git_blob_sha1": "739539800d061b6b34b7e9372785b8455c04cd05",
+      "sha256": "bb515fdd874f2cbc68e99b082cb7fa7c27fd593f54b568e23342f90df6fbeb06",
+      "url": "https://raw.githubusercontent.com/syediu/nanobench/934a1ab92c458cad99c9278a5cb63bf68af6e56c/datasets/dataset/B8_star_medium_rep1.csv"
+    },
+    {
+      "path": "datasets/dataset/B8_star_medium_rep1_metadata.yaml",
+      "bytes": 543,
+      "git_blob_sha1": "038e8cf51fa5739e0be75aff38349dcf521f5d10",
+      "sha256": "5f5351298b5b4a9cbc168f52beb5d5bbffb0755086242c0ad604653bbedc26ec",
+      "url": "https://raw.githubusercontent.com/syediu/nanobench/934a1ab92c458cad99c9278a5cb63bf68af6e56c/datasets/dataset/B8_star_medium_rep1_metadata.yaml"
+    },
+    {
+      "path": "datasets/dataset/B8_star_medium_rep3.csv",
+      "bytes": 2805025,
+      "git_blob_sha1": "e3b9c11bc6eabc5e8d06fe122d57df791d4a954f",
+      "sha256": "aab9f8461a2098ed02e0815581c022d65b612940abbc58aac04c0126b9fa3dcd",
+      "url": "https://raw.githubusercontent.com/syediu/nanobench/934a1ab92c458cad99c9278a5cb63bf68af6e56c/datasets/dataset/B8_star_medium_rep3.csv"
+    },
+    {
+      "path": "datasets/dataset/B8_star_medium_rep3_metadata.yaml",
+      "bytes": 543,
+      "git_blob_sha1": "fa39c257798e55c9f4af4dfb0fa957220df24d3f",
+      "sha256": "63202c156a167ae7573d97c677ba60484f7c312967464f71d57ab05dc4e2ed3b",
+      "url": "https://raw.githubusercontent.com/syediu/nanobench/934a1ab92c458cad99c9278a5cb63bf68af6e56c/datasets/dataset/B8_star_medium_rep3_metadata.yaml"
+    },
+    {
+      "path": "datasets/dataset/B8_star_fast_rep1.csv",
+      "bytes": 2830445,
+      "git_blob_sha1": "8c9dcc7b9049441438d838cd5a363d0b4d7249cc",
+      "sha256": "a2134e0d4e814deefb916f7034cddbcf5b5033d326545063378a383e0f2d85e9",
+      "url": "https://raw.githubusercontent.com/syediu/nanobench/934a1ab92c458cad99c9278a5cb63bf68af6e56c/datasets/dataset/B8_star_fast_rep1.csv"
+    },
+    {
+      "path": "datasets/dataset/B8_star_fast_rep1_metadata.yaml",
+      "bytes": 542,
+      "git_blob_sha1": "f3c5a35e5a86c04518c011d094114e7fae293243",
+      "sha256": "a8447bab23bc73b5c6e836541190b9c98ab28c4cbc440280af52024a78709e79",
+      "url": "https://raw.githubusercontent.com/syediu/nanobench/934a1ab92c458cad99c9278a5cb63bf68af6e56c/datasets/dataset/B8_star_fast_rep1_metadata.yaml"
+    },
+    {
+      "path": "datasets/dataset/B8_star_fast_rep3.csv",
+      "bytes": 2811556,
+      "git_blob_sha1": "ad9a7b9a33730c078e1f6b1af123304931afafdf",
+      "sha256": "cbe36b229507ea17919eba3fc9e036ec150e0c5a5ebbfda649e0f0433d9c2dc1",
+      "url": "https://raw.githubusercontent.com/syediu/nanobench/934a1ab92c458cad99c9278a5cb63bf68af6e56c/datasets/dataset/B8_star_fast_rep3.csv"
+    },
+    {
+      "path": "datasets/dataset/B8_star_fast_rep3_metadata.yaml",
+      "bytes": 543,
+      "git_blob_sha1": "931bbcb0cdcd3417ea0e187d5e863b9d3377043e",
+      "sha256": "fd485210fe507590590a1eff501d7f825d6a8de3405cd1fd2a472d83cfa20204",
+      "url": "https://raw.githubusercontent.com/syediu/nanobench/934a1ab92c458cad99c9278a5cb63bf68af6e56c/datasets/dataset/B8_star_fast_rep3_metadata.yaml"
+    }
+  ],
+  "total_bytes": 33902073,
+  "data_license": "BSD-3-Clause; source/LICENSE retained",
+  "protected_nc_material_accessed": false,
+  "scope": "Development replay only. The released timeline is offline aligned/resampled. No real latency or closed-loop claim."
+}
